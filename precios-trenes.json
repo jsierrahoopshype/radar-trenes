@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T15:19:30+00:00",
+  "generado": "2026-12-01T22:34:26+00:00",
   "alerta": "El scraper no ha leido NINGUNA ruta y se ha rendido tras 3 fallos seguidos. Ver el log.",
   "unidad": "precio 'desde' por persona (ida + vuelta). La referencia de la tabla es total de 4, por eso se compara contra referencia/4.",
   "ventanas": {
